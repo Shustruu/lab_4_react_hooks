@@ -29,7 +29,7 @@ function Header() {
       </div>
 
       <div className="flex-1 text-right">
-        <h1 className="text-[3rem] font-[900] leading-none uppercase mb-2.5 text-[#adff2f] tracking-tight drop-shadow-[0_2px_10px_rgba(173,255,47,0.2)]">
+        <h1 className="text-[3rem] font-[900] leading-none uppercase mb-2.5 text-[#b44747] tracking-tight drop-shadow-[0_2px_10px_rgba(173,255,47,0.2)]">
           LEONTII MAZANYI
         </h1>
         <p className="text-white dark:text-slate-300 font-bold uppercase tracking-widest">
